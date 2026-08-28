@@ -17,7 +17,7 @@
     "parse"
   ],
   "types": "types/index.d.ts",
-  "repository": "https://github.com/docs/remark-parse-no-trim",
+  "repository": "https://github.com/Alsabti5810/remark-parse-no-trim",
   "funding": {
     "type": "opencollective",
     "url": "https://opencollective.com/unified"
